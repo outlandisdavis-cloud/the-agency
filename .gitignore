@@ -1,0 +1,13 @@
+# Secrets and credentials
+.env
+.env.*
+*.session
+secrets/
+
+# Client data — never commit
+clients/
+*.db
+
+# Local clutter
+__pycache__/
+.DS_Store
