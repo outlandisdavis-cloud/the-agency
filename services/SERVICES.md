@@ -35,6 +35,12 @@ For booking appointments.
 - Works with the calendar you already use
 - Sends appointment reminders
 
+## Platform
+
+Each helper runs on our own platform, built in-house and hosted locally. It handles the parts customers care about most: every helper is kept separate from every other business, no customer data is shared between them, and every call an agent makes is metered and budgeted so spend stays visible.
+
+The platform is developed in a **private repository**. What's published here is deliberately limited to general service information — the walking skeleton, the instruction templates, and any customer data stay private.
+
 ## Setup + Monthly Care Plan
 
 - **Setup:** we learn your business, set up your helper, connect your phone, calendar, and other tools, and test it with you.

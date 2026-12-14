@@ -52,6 +52,7 @@ See [pitch/free-pilot.md](pitch/free-pilot.md) for details.
 - [Services](services/SERVICES.md)
 - [Case studies](case-studies/README.md)
 - [Free pilot pitch](pitch/free-pilot.md)
+- [How it's built](services/SERVICES.md#platform) — the platform behind the helpers, developed in a private repository
 
 ## Contact
 
